@@ -2,7 +2,7 @@ module github.com/usace-cloud-compute/cloudcompute-cli
 
 go 1.25.0
 
-replace github.com/usace-cloud-compute/cloudcompute => /workspaces/cloudcompute
+replace github.com/usace-cloud-compute/cloudcompute => /Users/rdcrlrsg/Projects/programming/hec/cloudcompute
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.36.3

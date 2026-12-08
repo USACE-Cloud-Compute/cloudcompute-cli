@@ -159,6 +159,10 @@ func (c *CmdCompute) Run() {
 
 	computeID := uuid.New()
 	fmt.Printf("Compute Identifier: %s\n", computeID.String())
+	var jobstores []CcJobStore
+	if c.jobStore != nil {
+		jobstores = []CcJobStore{c.jobStore}
+	}
 
 	ccCompute := CloudCompute{
 		Name:            "CCCLI-RUN",
@@ -166,7 +170,7 @@ func (c *CmdCompute) Run() {
 		JobQueue:        c.computeQueue,
 		Events:          eventGenerator,
 		ComputeProvider: c.provider,
-		JobStore:        c.jobStore,
+		JobStore:        jobstores,
 		EventProcessor:  c.eventPostProcessor,
 	}
 

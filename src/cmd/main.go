@@ -278,6 +278,8 @@ func initializeCommands() {
 }
 
 func main() {
+	a := os.Args
+	fmt.Println(a)
 	initializeCommands()
 	rootCmd.AddCommand(runCmd)
 	rootCmd.AddCommand(registerCmd)
