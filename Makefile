@@ -14,3 +14,9 @@ build: ## Build the cccli binary
 	GOOS=linux GOARCH=amd64 go build -ldflags "-X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(DATE)" -o ../dist/cccli-linux-amd ./cmd; \
 	GOOS=windows GOARCH=amd64 go build -ldflags "-X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(DATE)" -o ../dist/cccli-windows-amd ./cmd; \
 	GOOS=darwin GOARCH=arm64 go build -ldflags "-X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(DATE)" -o ../dist/cccli-darwin ./cmd;
+
+
+build1: ## Build the cccli binary
+	mkdir -p dist; \
+	cd src; \
+	GOOS=linux GOARCH=amd64 go build -ldflags "-X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.date=$(DATE)" -o ../dist/cccli ./cmd;
