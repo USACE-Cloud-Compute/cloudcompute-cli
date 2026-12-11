@@ -1,8 +1,10 @@
 module github.com/usace-cloud-compute/cloudcompute-cli
 
-go 1.25.0
+go 1.27.0
 
-replace github.com/usace-cloud-compute/cloudcompute => /Users/rdcrlrsg/Projects/programming/hec/cloudcompute
+//replace github.com/usace-cloud-compute/cloudcompute => /workspaces/cloudcompute
+
+//replace github.com/usace-cloud-compute/cc-go-sdk => /workspaces/cc-go-sdk
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.36.3
@@ -11,8 +13,8 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/invopop/jsonschema v0.13.0
 	github.com/spf13/cobra v1.9.1
-	github.com/usace-cloud-compute/cc-go-sdk v0.0.0-20261030200125-f30fddcf3628
-	github.com/usace-cloud-compute/cloudcompute v0.0.0-20261105181749-c78e2517d423
+	github.com/usace-cloud-compute/cc-go-sdk v0.0.0-20261201142047-7fa12ab571fd
+	github.com/usace-cloud-compute/cloudcompute v0.0.0-20261210161938-686cf13af633
 	github.com/vbauerster/mpb/v8 v8.11.2
 	github.com/wk8/go-ordered-map/v2 v2.1.8
 )
@@ -141,7 +143,7 @@ require (
 	github.com/spf13/cast v1.9.2 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
 	github.com/upper/db/v4 v4.10.0 // indirect
-	github.com/usace-cloud-compute/filesapi v0.0.0-20261029184516-67fc7e91b0bd // indirect
+	github.com/usace-cloud-compute/filesapi v0.0.0-20261130161313-bfc7b3fffd15 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasttemplate v1.2.2 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
